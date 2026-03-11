@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #5899e4;
+    color: #f5f5f5;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.container div {
+    text-align: center;
+}
+
+img {
+    width: 200px;
+    height: auto;
+    border-radius: 8px;
+    border: 2px solid #555;
+}
+button, a {
+    background: #00bcd4;
+    padding: 10px 18px;
+    margin: 10px;
+    text-decoration: none;
+    color: #000;
+    border-radius: 6px;
+}

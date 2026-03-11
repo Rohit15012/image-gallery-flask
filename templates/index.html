@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Upload</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Upload Images</h1>
+
+<form method="POST" enctype="multipart/form-data">
+    <input type="file" name="image">
+    <button type="submit">Upload</button>
+</form>
+
+
+
+<div class="container">
+    {% for image in images %}
+    <div class="card">
+        <img src="{{ url_for('uploads', name=image) }}">
+        <br>
+        <a href="{{ url_for('delete', name=image) }}">Delete</a>
+    </div>
+    {% endfor %}
+</div>
+
+<div id="preview" onclick="closePreview()">
+  <img id="previewImg">
+</div>
+
+<script>
+function openPreview(src) {
+  document.getElementById("previewImg").src = src;
+  document.getElementById("preview").style.display = "flex";
+}
+function closePreview() {
+  document.getElementById("preview").style.display = "none";
+}
+</script>
+
+
+</body>
+</html>
